@@ -7,6 +7,7 @@
 * extraction of elements of a semver version syntax
 
 Since version 1.1 `samovar` understand both [NPM]() and [Elixir]() standard for version comparisons.
-A cheat-sheet page is available to remind equivalences.
+
+A [cheat-sheet](https://github.com/crownedgrouse/samovar/wiki/Elixir-dialect) page is available to remind equivalences.
  
 
