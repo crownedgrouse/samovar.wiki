@@ -1,4 +1,6 @@
-# NPM/Elixir syntax equivalences
+# Elixir dialect
+
+## NPM/Elixir syntax equivalences
 
 |     NPM       |    Elixir        |   Comment on Elixir syntax       |   
 | ------------- | ---------------- | -------------------------------- | 
