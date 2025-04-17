@@ -25,3 +25,7 @@ Conversion will be done on the fly to NPM standard before evaluation.
 | `~> 2.0`       | `>=2.0.0 <3.0.0` |
 | `~> 2.1`       | `>= 2.1.0 <3.0.0` |
 
+## Limitations
+
+
+
