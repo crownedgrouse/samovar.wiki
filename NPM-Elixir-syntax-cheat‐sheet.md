@@ -9,5 +9,5 @@
 | `<=`          | `<=`          | Anything older or equal than     |
 | ` `           | `and`         | Condition `and` between versions |
 | `\|\|`        | `or`          | Condition `or` between versions  |
-| `~x.y.z`      | `~>&nbsp;x.y.0`    | Allows patch-level changes if a minor version is specified on the comparator. Allows minor-level changes if not.   |
+| `~x.y.z`      | <pre>`~> x.y.0`</pre>   | Allows patch-level changes if a minor version is specified on the comparator. Allows minor-level changes if not.   |
 | `^x.y.z`       | `~> x.y`     | Allows changes that do not modify the left-most non-zero element in the [major, minor, patch] tuple  |
