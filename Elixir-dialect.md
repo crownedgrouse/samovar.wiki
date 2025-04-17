@@ -1,4 +1,4 @@
-# Elixir dialect
+# NPM vs Elixir syntax cheat‐sheet
 
 ## NPM/Elixir syntax equivalences
 
