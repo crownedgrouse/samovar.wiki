@@ -15,6 +15,8 @@
 | `^x.y.z`       | `~> x.y`        | Allows changes that do not modify the left-most non-zero element in the [major, minor, patch] tuple  |
 
 ## Conversion examples
+Conversion will be done on the fly to NPM standard before evaluation.
+
 |   input        |  convert to      |
 |----------------|------------------|
 | `~> 2.0.0`     | `>=2.0.0 <2.1.0` |
