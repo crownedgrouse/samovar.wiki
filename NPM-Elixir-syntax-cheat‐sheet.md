@@ -6,4 +6,4 @@
 | `>`           | `>`           | Anything later than              |
 | `>=`          | `>=`          | Anything later or equal than     |
 | ` `           | `and`         | Condition `and` between versions |
-| `||`          | `or`          | Condition `or` between versions  |
+| `\|\|`        | `or`          | Condition `or` between versions  |
