@@ -30,5 +30,18 @@ false
 3> GT("1.2.3","1.0.0").
 true
 ```
+## Partition of a list of version vs a pivot
+
+```erlang
+1> GT = fun(V, R) -> samovar:check(V, ">"++R) end.
+#Fun<erl_eval.41.81571850>
+2> R = "2.0.0".
+"2.0.0"
+3> S = fun(X) -> GT(X, R) end.
+#Fun<erl_eval.42.81571850>
+4> lists:partition(S, ["1.1.0","1.2.3","2.0.1","3.1.2"]).
+{["2.0.1","3.1.2"],["1.1.0","1.2.3"]}
+```
+
  
 
