@@ -11,9 +11,9 @@ Since version 1.1 `samovar` understand both [NPM]() and [Elixir]() standard for 
 A [cheat-sheet](https://github.com/crownedgrouse/samovar/wiki/Elixir-dialect) page is available to remind equivalences.
 
 ## Tips
+No function is available to compare two versions, as `check/2` can be used for almost anything... See below examples.
 
 ### Greater (or Lower) function ?
-No function is available to compare two version, as `check/2` can be used for almost anything...
 
 ```erlang
 1> samovar:check("1.2.3", ">2.0.0").
