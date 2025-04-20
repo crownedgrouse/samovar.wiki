@@ -45,7 +45,22 @@ Below an example to partition a list of versions between a sublist strictly high
 ```
 ## Get highest version compatible with a requirement
 
-``èrlang
+```erlang
+1> LTE = fun(V, R) -> samovar:check(V, "<="++R) end.
+#Fun<erl_eval.41.81571850>
+2>  R = "2.0.0".
+"2.0.0"
+3>  S = fun(X) -> LTE(X, R) end.
+#Fun<erl_eval.42.81571850>
+4> {SL, NSL} = lists:partition(S, ["1.1.0","1.2.3","2.0.1","3.1.2"]).
+{["1.1.0","1.2.3"],["2.0.1","3.1.2"]}
+5> SORT = fun(A, B) -> samovar:check(A, ">="++B) end.
+#Fun<erl_eval.41.81571850>
+6> lists:sort(SORT, SL).
+["1.2.3","1.1.0"]
+7> BEST = hd(lists:sort(SORT, SL)).
+"1.2.3"
+
 
 ```
 
