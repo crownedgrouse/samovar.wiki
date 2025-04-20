@@ -31,6 +31,7 @@ false
 true
 ```
 ## Partition of a list of version vs a pivot
+Below an example to partition a list of versions between a sublist strictly higher than "2.0.0" and not.
 
 ```erlang
 1> GT = fun(V, R) -> samovar:check(V, ">"++R) end.
@@ -41,6 +42,11 @@ true
 #Fun<erl_eval.42.81571850>
 4> lists:partition(S, ["1.1.0","1.2.3","2.0.1","3.1.2"]).
 {["2.0.1","3.1.2"],["1.1.0","1.2.3"]}
+```
+## Get highest version compatible with a requirement
+
+``èrlang
+
 ```
 
  
