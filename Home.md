@@ -9,5 +9,26 @@
 Since version 1.1 `samovar` understand both [NPM]() and [Elixir]() standard for version comparisons.
 
 A [cheat-sheet](https://github.com/crownedgrouse/samovar/wiki/Elixir-dialect) page is available to remind equivalences.
+
+## Tips
+
+### Greater (or Lower) function ?
+No function is available to compare two version, as `check/2` can be used for almost anything...
+
+```erlang
+1> samovar:check("1.2.3", ">2.0.0").
+false
+```
+So you can create you own functions or fun() :
+
+```erlang
+% Creating a 'greater than' fun
+1> GT = fun(V, R) -> samovar:check(V, ">"++R) end.
+#Fun<erl_eval.41.81571850>
+2> GT("1.2.3","2.0.0").
+false
+3> GT("1.2.3","1.0.0").
+true
+```
  
 
